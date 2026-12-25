@@ -1,7 +1,7 @@
 # Project Title
 ThrivingAF (Thriving as Freelancers)
-
-Market Like a Boss. 
+Market Like a Boss.
+An AI marketing tool built on Meta's Llama that turns ten questions into a tailored marketing plan.
 
 ![ThrivingAF Demo](src/assets/images/Features.gif)
 
