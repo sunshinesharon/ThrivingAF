@@ -13,7 +13,7 @@ CORS(app)  # Enable CORS for the entire application
 # Model Imports
 os.environ["OPENAI_API_BASE"] = "https://api.groq.com/openai/v1"
 os.environ["OPENAI_MODEL_NAME"] = "llama3-70b-8192"
-os.environ["OPENAI_API_KEY"] = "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"
+os.environ["OPENAI_API_KEY"] = os.environ.get("LLAMA_API_KEY", "")
 ## model = Ollama(model="llama3")
 
 # Function to read Yaml File Paramters 
