@@ -1,7 +1,7 @@
 # Project Title
 ThrivingAF (Thriving as Freelancers)
-
 Market Like a Boss. 
+An AI marketing tool built on Meta's Llama that turns ten questions into a tailored marketing plan.
 
 ## Overview
 ThrivingAF is a web-based marketing tool designed to empower Freelancers and  solopreneurs to craft compelling personal brands and execute effective marketing strategies.
